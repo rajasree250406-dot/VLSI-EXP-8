@@ -174,6 +174,9 @@ endmodule
 
 ## Simulation Results
 
+<img width="1917" height="1017" alt="Exp 8 Output" src="https://github.com/user-attachments/assets/2bb72315-fcf7-4465-a44f-47db1e9b8bdb" />
+
+
 
 
 
